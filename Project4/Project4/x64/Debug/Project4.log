@@ -1,0 +1,14 @@
+﻿  MainForm.cpp
+  MyList.cpp
+C:\Users\MK\Documents\year 2 sem1\TicTacToe - Magy Kromel 2024.00641\Project4\Project4\MainForm.h(262,37): warning C5307: 'System::String::String(wchar_t,int)': argument (1) converted from 'char' to 'wchar_t'. Missing 'L' encoding-prefix for character literal?
+  (compiling source file 'MainForm.cpp')
+  
+C:\Users\MK\Documents\year 2 sem1\TicTacToe - Magy Kromel 2024.00641\Project4\Project4\MainForm.h(323,61): warning C5307: 'System::String::String(wchar_t,int)': argument (1) converted from 'char' to 'wchar_t'. Missing 'L' encoding-prefix for character literal?
+  (compiling source file 'MainForm.cpp')
+  
+  TicTacToe.cpp
+C:\Users\MK\Documents\year 2 sem1\TicTacToe - Magy Kromel 2024.00641\Project4\Project4\TicTacToe.cpp(103,19): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Generating Code...
+  MainForm.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  Project4.vcxproj -> C:\Users\MK\Documents\year 2 sem1\TicTacToe - Magy Kromel 2024.00641\Project4\x64\Debug\Project4.exe
